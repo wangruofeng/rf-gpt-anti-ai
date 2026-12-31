@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 350" width="960" height="350" role="img" aria-labelledby="title desc">
+<title id="title">Case 08 · Text selection</title>
+<desc id="desc">Before — Labels get selected. After — Content stays selectable.</desc>
+<g font-family="Arial, Helvetica, sans-serif">
+<rect x="0" y="0" width="960" height="350" rx="18" fill="#eff3f3" stroke="none" stroke-width="1.5"/>
+<g transform="translate(26 20)">
+<rect x="0" y="0" width="442" height="310" rx="15" fill="#fff" stroke="none" stroke-width="1.5"/>
+<text x="31" y="36" font-size="17" fill="#af4328" font-weight="700">BEFORE   /   08</text>
+<text x="31" y="70" font-size="24" fill="#173532" font-weight="700">Labels get selected</text>
+<g transform="translate(31 91)">
+<text x="0" y="21" font-size="18" fill="#526769" font-weight="500">Drag across a tab</text>
+<rect x="0" y="35" width="182" height="53" rx="8" fill="#c3e8e0" stroke="none" stroke-width="1.5"/>
+<rect x="192" y="35" width="188" height="53" rx="8" fill="#f1f5f6" stroke="none" stroke-width="1.5"/>
+<rect x="26" y="47" width="100" height="29" rx="1" fill="#a8caff" stroke="none" stroke-width="1.5"/>
+<text x="28" y="69" font-size="21" fill="#173532" font-weight="500">Overview</text>
+<text x="223" y="69" font-size="21" fill="#173532" font-weight="500">Compare</text>
+<g transform="translate(130 60)">
+<path d="M0 0l22 11-9 3 5 10-5 3-5-11-8 7z" stroke="#fff" stroke-width="1.4" fill="#173532" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text x="0" y="130" font-size="18" fill="#526769" font-weight="500">Copy a value</text>
+<rect x="0" y="145" width="380" height="55" rx="8" fill="#f1f5f6" stroke="none" stroke-width="1.5"/>
+<rect x="18" y="158" width="131" height="29" rx="1" fill="#a8caff" stroke="none" stroke-width="1.5"/>
+<text x="20" y="180" font-size="22" fill="#173532" font-weight="500">model-v2.1</text>
+<path d="M149 158v28" stroke="#173532" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+</g>
+<g transform="translate(492 20)">
+<rect x="0" y="0" width="442" height="310" rx="15" fill="#fff" stroke="none" stroke-width="1.5"/>
+<text x="31" y="36" font-size="17" fill="#087365" font-weight="700">AFTER   /   08</text>
+<text x="31" y="70" font-size="24" fill="#173532" font-weight="700">Content stays selectable</text>
+<g transform="translate(31 91)">
+<text x="0" y="21" font-size="18" fill="#526769" font-weight="500">Drag across a tab</text>
+<rect x="0" y="35" width="182" height="53" rx="8" fill="#c3e8e0" stroke="none" stroke-width="1.5"/>
+<rect x="192" y="35" width="188" height="53" rx="8" fill="#f1f5f6" stroke="none" stroke-width="1.5"/>
+<text x="28" y="69" font-size="21" fill="#173532" font-weight="500">Overview</text>
+<text x="223" y="69" font-size="21" fill="#173532" font-weight="500">Compare</text>
+<g transform="translate(130 60)">
+<path d="M0 0l22 11-9 3 5 10-5 3-5-11-8 7z" stroke="#fff" stroke-width="1.4" fill="#173532" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text x="0" y="130" font-size="18" fill="#526769" font-weight="500">Copy a value</text>
+<rect x="0" y="145" width="380" height="55" rx="8" fill="#f1f5f6" stroke="none" stroke-width="1.5"/>
+<rect x="18" y="158" width="131" height="29" rx="1" fill="#a8caff" stroke="none" stroke-width="1.5"/>
+<text x="20" y="180" font-size="22" fill="#173532" font-weight="500">model-v2.1</text>
+<path d="M149 158v28" stroke="#173532" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+</g>
+</g>
+</svg>

@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 350" width="960" height="350" role="img" aria-labelledby="title desc">
+<title id="title">Case 02 · Direction cues</title>
+<desc id="desc">Before — Every link has an arrow. After — Keep the disclosure arrow.</desc>
+<g font-family="Arial, Helvetica, sans-serif">
+<rect x="0" y="0" width="960" height="350" rx="18" fill="#eff3f3" stroke="none" stroke-width="1.5"/>
+<g transform="translate(26 20)">
+<rect x="0" y="0" width="442" height="310" rx="15" fill="#fff" stroke="none" stroke-width="1.5"/>
+<text x="31" y="36" font-size="17" fill="#af4328" font-weight="700">BEFORE   /   02</text>
+<text x="31" y="70" font-size="24" fill="#173532" font-weight="700">Every link has an arrow</text>
+<g transform="translate(31 91)">
+<rect x="0" y="0" width="380" height="59" rx="8" fill="#f1f5f6" stroke="none" stroke-width="1.5"/>
+<text x="17" y="37" font-size="21" fill="#173532" font-weight="500">Read the 2025 letter</text>
+<g transform="translate(336 20)">
+<path d="M0 9h20m-8-8 8 8-8 8" stroke="#526769" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<rect x="0" y="70" width="380" height="59" rx="8" fill="#f1f5f6" stroke="none" stroke-width="1.5"/>
+<text x="17" y="107" font-size="21" fill="#173532" font-weight="500">2024</text>
+<g transform="translate(336 90)">
+<path d="M1 18L18 1M4 1h14v14" stroke="#526769" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<rect x="0" y="140" width="380" height="59" rx="8" fill="#f1f5f6" stroke="none" stroke-width="1.5"/>
+<text x="17" y="177" font-size="21" fill="#173532" font-weight="500">Contents</text>
+<g transform="translate(347 169)">
+<path d="M-7 -3l7 7 7-7" stroke="#526769" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+</g>
+</g>
+<g transform="translate(492 20)">
+<rect x="0" y="0" width="442" height="310" rx="15" fill="#fff" stroke="none" stroke-width="1.5"/>
+<text x="31" y="36" font-size="17" fill="#087365" font-weight="700">AFTER   /   02</text>
+<text x="31" y="70" font-size="24" fill="#173532" font-weight="700">Keep the disclosure arrow</text>
+<g transform="translate(31 91)">
+<rect x="0" y="0" width="380" height="59" rx="8" fill="#f1f5f6" stroke="none" stroke-width="1.5"/>
+<text x="17" y="37" font-size="21" fill="#173532" font-weight="500">Read the 2025 letter</text>
+<rect x="0" y="70" width="380" height="59" rx="8" fill="#f1f5f6" stroke="none" stroke-width="1.5"/>
+<text x="17" y="107" font-size="21" fill="#173532" font-weight="500">Previous year · 2024</text>
+<rect x="0" y="140" width="380" height="59" rx="8" fill="#f1f5f6" stroke="none" stroke-width="1.5"/>
+<text x="17" y="177" font-size="21" fill="#173532" font-weight="500">Contents</text>
+<g transform="translate(347 169)">
+<path d="M-7 -3l7 7 7-7" stroke="#526769" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+</g>
+</g>
+</g>
+</svg>

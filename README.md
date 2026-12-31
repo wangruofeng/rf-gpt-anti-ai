@@ -1,6 +1,6 @@
 # rf-gpt-anti-ai
 
-**简体中文** · [English](README.en.md) · [15 个案例](skills/rf-gpt-anti-ai/references/cases.md) · [MIT](LICENSE)
+**简体中文** · [English](README.en.md) · [15 个图解案例](skills/rf-gpt-anti-ai/references/cases.md) · [MIT](LICENSE)
 
 一个给 Codex 等编程助手用的界面审查 Skill。把截图、页面或组件交给它，让它指出具体哪里看着别扭、怎么改、改完怎样确认。名字里的「反 AI」指的是打磨生成界面里反复出现的设计问题。它不判断作品是否由 AI 生成。
 
@@ -8,7 +8,7 @@
 
 文章目录里，第二项是当前章节，鼠标正停在第三项上。两块底色连在一起时，很难一眼看清点下去会跳到哪一节。
 
-![案例 15 示意图。左侧两行底色相连，右侧保留按钮高度，在两行之间留出 6 像素。](docs/outline.svg)
+![案例 15 示意图。左侧两行底色相连，右侧保留按钮高度，在两行之间留出 6 像素。](skills/rf-gpt-anti-ai/references/images/15.svg)
 
 > $rf-gpt-anti-ai 当前章节和鼠标悬停的章节看起来粘在一起了。请按案例 13 和 15 修复，保留原来的点击区域和层级缩进。
 
@@ -24,7 +24,7 @@
 
 ## 安装到一个项目
 
-先下载并解压仓库，或使用已有的本地副本。进入含有本文件的仓库根目录，选择一种方式。Skill 本身只有两份 Markdown 文件，无需安装运行时依赖。
+先下载并解压仓库，或使用已有的本地副本。进入含有本文件的仓库根目录，选择一种方式。安装包包含技能入口、中英文案例库和 15 张 SVG 对照图，无需运行时依赖。
 
 **macOS / Linux**　把示例路径换成要审查的项目根目录。脚本仅复制本地文件，遇到同名目录或软链接会停止。
 
@@ -38,12 +38,14 @@ sh install.sh "/path/to/your-project"
 rf-gpt-anti-ai/
 ├── SKILL.md
 └── references/
-    └── cases.md
+    ├── cases.md
+    ├── cases.en.md
+    └── images/  (01.svg … 15.svg)
 ```
 
 在目标项目重新开启会话。在 Codex 中输入 `$rf-gpt-anti-ai` 并附上任务。也可以直接让助手读取 [SKILL.md](skills/rf-gpt-anti-ai/SKILL.md) 和案例库。已有同名全局技能时，建议只在测试项目里试用，并明确指定项目内的文件路径。
 
-升级前先比较本地改动，确认后再手动替换这两份文件。卸载时只移除本次复制的技能目录。
+升级前先比较本地改动，确认后再手动替换技能目录。卸载时只移除本次复制的技能目录。
 
 ## 三种用法
 

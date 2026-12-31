@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 350" width="960" height="350" role="img" aria-labelledby="title desc">
+<title id="title">Case 01 · Arrow clearance</title>
+<desc id="desc">Before — Arrow touches edge. After — Room for the arrow.</desc>
+<g font-family="Arial, Helvetica, sans-serif">
+<rect x="0" y="0" width="960" height="350" rx="18" fill="#eff3f3" stroke="none" stroke-width="1.5"/>
+<g transform="translate(26 20)">
+<rect x="0" y="0" width="442" height="310" rx="15" fill="#fff" stroke="none" stroke-width="1.5"/>
+<text x="31" y="36" font-size="17" fill="#af4328" font-weight="700">BEFORE   /   01</text>
+<text x="31" y="70" font-size="24" fill="#173532" font-weight="700">Arrow touches edge</text>
+<g transform="translate(31 91)">
+<text x="0" y="26" font-size="20" fill="#526769" font-weight="500">Model provider</text>
+<rect x="1" y="47" width="378" height="68" rx="9" fill="#fff" stroke="#c9d6d6" stroke-width="2"/>
+<text x="21" y="89" font-size="24" fill="#173532" font-weight="500">OpenAI · 2</text>
+<g transform="translate(371 81)">
+<path d="M-7 -3l7 7 7-7" stroke="#526769" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<path d="M378 98v37h-37" stroke="#af4328" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="235" y="143" font-size="19" fill="#af4328" font-weight="700">0 px gap</text>
+<text x="1" y="193" font-size="18" fill="#526769" font-weight="500">Visible edge to inner border</text>
+</g>
+</g>
+<g transform="translate(492 20)">
+<rect x="0" y="0" width="442" height="310" rx="15" fill="#fff" stroke="none" stroke-width="1.5"/>
+<text x="31" y="36" font-size="17" fill="#087365" font-weight="700">AFTER   /   01</text>
+<text x="31" y="70" font-size="24" fill="#173532" font-weight="700">Room for the arrow</text>
+<g transform="translate(31 91)">
+<text x="0" y="26" font-size="20" fill="#526769" font-weight="500">Model provider</text>
+<rect x="1" y="47" width="378" height="68" rx="9" fill="#fff" stroke="#c9d6d6" stroke-width="2"/>
+<text x="21" y="89" font-size="24" fill="#173532" font-weight="500">OpenAI · 2</text>
+<g transform="translate(363 81)">
+<path d="M-7 -3l7 7 7-7" stroke="#526769" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<path d="M370 98v37h-29" stroke="#087365" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="235" y="143" font-size="19" fill="#087365" font-weight="700">8 px gap</text>
+<text x="1" y="193" font-size="18" fill="#526769" font-weight="500">Visible edge to inner border</text>
+</g>
+</g>
+</g>
+</svg>

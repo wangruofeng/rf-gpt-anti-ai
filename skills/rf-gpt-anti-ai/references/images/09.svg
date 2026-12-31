@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 350" width="960" height="350" role="img" aria-labelledby="title desc">
+<title id="title">Case 09 · Action labels</title>
+<desc id="desc">Before — Ambiguous action. After — Action and state agree.</desc>
+<g font-family="Arial, Helvetica, sans-serif">
+<rect x="0" y="0" width="960" height="350" rx="18" fill="#eff3f3" stroke="none" stroke-width="1.5"/>
+<g transform="translate(26 20)">
+<rect x="0" y="0" width="442" height="310" rx="15" fill="#fff" stroke="none" stroke-width="1.5"/>
+<text x="31" y="36" font-size="17" fill="#af4328" font-weight="700">BEFORE   /   09</text>
+<text x="31" y="70" font-size="24" fill="#173532" font-weight="700">Ambiguous action</text>
+<g transform="translate(31 91)">
+<text x="0" y="36" font-size="19" fill="#526769" font-weight="500">Enter</text>
+<rect x="106" y="0" width="274" height="57" rx="8" fill="#def3ec" stroke="none" stroke-width="1.5"/>
+<g transform="translate(128 17)">
+<path d="M0 0h9v22H0zM14 0h9v22h-9z" stroke="#087365" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text x="170" y="36" font-size="20" fill="#173532" font-weight="600">Models</text>
+<text x="0" y="106" font-size="19" fill="#526769" font-weight="500">Cancel</text>
+<rect x="106" y="70" width="274" height="57" rx="8" fill="#def3ec" stroke="none" stroke-width="1.5"/>
+<g transform="translate(128 87)">
+<path d="M0 0h9v22H0zM14 0h9v22h-9z" stroke="#087365" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text x="170" y="106" font-size="20" fill="#173532" font-weight="600">Models</text>
+<text x="0" y="176" font-size="19" fill="#526769" font-weight="500">Confirm</text>
+<rect x="106" y="140" width="274" height="57" rx="8" fill="#173532" stroke="none" stroke-width="1.5"/>
+<g transform="translate(128 157)">
+<path d="M0 0h9v22H0zM14 0h9v22h-9z" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text x="170" y="176" font-size="20" fill="#fff" font-weight="600">Models</text>
+</g>
+</g>
+<g transform="translate(492 20)">
+<rect x="0" y="0" width="442" height="310" rx="15" fill="#fff" stroke="none" stroke-width="1.5"/>
+<text x="31" y="36" font-size="17" fill="#087365" font-weight="700">AFTER   /   09</text>
+<text x="31" y="70" font-size="24" fill="#173532" font-weight="700">Action and state agree</text>
+<g transform="translate(31 91)">
+<text x="0" y="36" font-size="19" fill="#526769" font-weight="500">Enter</text>
+<rect x="106" y="0" width="274" height="57" rx="8" fill="#def3ec" stroke="none" stroke-width="1.5"/>
+<g transform="translate(128 17)">
+<path d="M0 0l4 1 18 21M22 0l-4 1L0 22M0 14l8 8M14 22l8-8" stroke="#087365" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text x="170" y="36" font-size="20" fill="#173532" font-weight="600">Compare models</text>
+<text x="0" y="106" font-size="19" fill="#526769" font-weight="500">Cancel</text>
+<rect x="106" y="70" width="274" height="57" rx="8" fill="#def3ec" stroke="none" stroke-width="1.5"/>
+<g transform="translate(128 87)">
+<path d="M2 2l18 18M22 2L2 20" stroke="#087365" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text x="170" y="106" font-size="20" fill="#173532" font-weight="600">Exit comparison</text>
+<text x="0" y="176" font-size="19" fill="#526769" font-weight="500">Confirm</text>
+<rect x="106" y="140" width="274" height="57" rx="8" fill="#173532" stroke="none" stroke-width="1.5"/>
+<g transform="translate(128 157)">
+<path d="M4 0l17 11-17 11z" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text x="170" y="176" font-size="20" fill="#fff" font-weight="600">Start comparison</text>
+</g>
+</g>
+</g>
+</svg>

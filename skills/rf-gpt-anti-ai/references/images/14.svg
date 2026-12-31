@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 350" width="960" height="350" role="img" aria-labelledby="title desc">
+<title id="title">Case 14 · Loading states</title>
+<desc id="desc">Before — Cached image flashes. After — Cached image stays visible.</desc>
+<g font-family="Arial, Helvetica, sans-serif">
+<rect x="0" y="0" width="960" height="350" rx="18" fill="#eff3f3" stroke="none" stroke-width="1.5"/>
+<g transform="translate(26 20)">
+<rect x="0" y="0" width="442" height="310" rx="15" fill="#fff" stroke="none" stroke-width="1.5"/>
+<text x="31" y="36" font-size="17" fill="#af4328" font-weight="700">BEFORE   /   14</text>
+<text x="31" y="70" font-size="24" fill="#173532" font-weight="700">Cached image flashes</text>
+<g transform="translate(31 91)">
+<g transform="translate(0 2)">
+<text x="6" y="19" font-size="17" fill="#526769" font-weight="600">Loaded</text>
+<rect x="0" y="35" width="114" height="91" rx="8" fill="#c0e6e2" stroke="none" stroke-width="1.5"/>
+<rect x="69" y="48" width="22" height="22" rx="11" fill="#ffb749" stroke="none" stroke-width="1.5"/>
+<path d="M0 111l40-43 28 30 20-16 26 27v17H0Z" stroke="none" stroke-width="0" fill="#087365" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="0" y="139" width="103" height="7" rx="3" fill="#c9d6d6" stroke="none" stroke-width="1.5"/>
+<rect x="0" y="153" width="71" height="7" rx="3" fill="#c9d6d6" stroke="none" stroke-width="1.5"/>
+</g>
+<g transform="translate(131 2)">
+<text x="6" y="19" font-size="17" fill="#526769" font-weight="600">Revisit</text>
+<rect x="0" y="35" width="114" height="91" rx="8" fill="#e1e6ea" stroke="none" stroke-width="1.5"/>
+<rect x="0" y="139" width="103" height="7" rx="3" fill="#c9d6d6" stroke="none" stroke-width="1.5"/>
+<rect x="0" y="153" width="71" height="7" rx="3" fill="#c9d6d6" stroke="none" stroke-width="1.5"/>
+</g>
+<g transform="translate(262 2)">
+<text x="6" y="19" font-size="17" fill="#526769" font-weight="600">Ready</text>
+<rect x="0" y="35" width="114" height="91" rx="8" fill="#c0e6e2" stroke="none" stroke-width="1.5"/>
+<rect x="69" y="48" width="22" height="22" rx="11" fill="#ffb749" stroke="none" stroke-width="1.5"/>
+<path d="M0 111l40-43 28 30 20-16 26 27v17H0Z" stroke="none" stroke-width="0" fill="#087365" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="0" y="139" width="103" height="7" rx="3" fill="#c9d6d6" stroke="none" stroke-width="1.5"/>
+<rect x="0" y="153" width="71" height="7" rx="3" fill="#c9d6d6" stroke="none" stroke-width="1.5"/>
+</g>
+<path d="M3 184h120l66 22 66-22h121" stroke="#af4328" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+</g>
+<g transform="translate(492 20)">
+<rect x="0" y="0" width="442" height="310" rx="15" fill="#fff" stroke="none" stroke-width="1.5"/>
+<text x="31" y="36" font-size="17" fill="#087365" font-weight="700">AFTER   /   14</text>
+<text x="31" y="70" font-size="24" fill="#173532" font-weight="700">Cached image stays visible</text>
+<g transform="translate(31 91)">
+<g transform="translate(0 2)">
+<text x="6" y="19" font-size="17" fill="#526769" font-weight="600">Loaded</text>
+<rect x="0" y="35" width="114" height="91" rx="8" fill="#c0e6e2" stroke="none" stroke-width="1.5"/>
+<rect x="69" y="48" width="22" height="22" rx="11" fill="#ffb749" stroke="none" stroke-width="1.5"/>
+<path d="M0 111l40-43 28 30 20-16 26 27v17H0Z" stroke="none" stroke-width="0" fill="#087365" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="0" y="139" width="103" height="7" rx="3" fill="#c9d6d6" stroke="none" stroke-width="1.5"/>
+<rect x="0" y="153" width="71" height="7" rx="3" fill="#c9d6d6" stroke="none" stroke-width="1.5"/>
+</g>
+<g transform="translate(131 2)">
+<text x="6" y="19" font-size="17" fill="#526769" font-weight="600">Revisit</text>
+<rect x="0" y="35" width="114" height="91" rx="8" fill="#c0e6e2" stroke="none" stroke-width="1.5"/>
+<rect x="69" y="48" width="22" height="22" rx="11" fill="#ffb749" stroke="none" stroke-width="1.5"/>
+<path d="M0 111l40-43 28 30 20-16 26 27v17H0Z" stroke="none" stroke-width="0" fill="#087365" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="0" y="139" width="103" height="7" rx="3" fill="#c9d6d6" stroke="none" stroke-width="1.5"/>
+<rect x="0" y="153" width="71" height="7" rx="3" fill="#c9d6d6" stroke="none" stroke-width="1.5"/>
+</g>
+<g transform="translate(262 2)">
+<text x="6" y="19" font-size="17" fill="#526769" font-weight="600">Ready</text>
+<rect x="0" y="35" width="114" height="91" rx="8" fill="#c0e6e2" stroke="none" stroke-width="1.5"/>
+<rect x="69" y="48" width="22" height="22" rx="11" fill="#ffb749" stroke="none" stroke-width="1.5"/>
+<path d="M0 111l40-43 28 30 20-16 26 27v17H0Z" stroke="none" stroke-width="0" fill="#087365" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="0" y="139" width="103" height="7" rx="3" fill="#c9d6d6" stroke="none" stroke-width="1.5"/>
+<rect x="0" y="153" width="71" height="7" rx="3" fill="#c9d6d6" stroke="none" stroke-width="1.5"/>
+</g>
+<path d="M3 184h373" stroke="#087365" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+</g>
+</g>
+</svg>

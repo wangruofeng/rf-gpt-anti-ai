@@ -1,6 +1,6 @@
 # rf-gpt-anti-ai
 
-[简体中文](README.md) · **English** · [15 cases in Chinese](skills/rf-gpt-anti-ai/references/cases.md) · [MIT](LICENSE)
+[简体中文](README.md) · **English** · [15 illustrated cases](skills/rf-gpt-anti-ai/references/cases.en.md) · [MIT](LICENSE)
 
 A UI review skill for coding agents such as Codex. Give it a screenshot, a page, or a component to get a specific finding, a suggested fix, and a way to verify the result. The name refers to recurring design problems in generated interfaces. The skill does not detect AI authorship.
 
@@ -8,7 +8,7 @@ A UI review skill for coding agents such as Codex. Give it a screenshot, a page,
 
 In this article outline, the second row marks the current section. The pointer is over the third. When the two backgrounds touch, it is hard to tell which section a click will open.
 
-![Case 15. The highlights touch on the left. A 6 px gap separates them on the right without shrinking either button.](docs/outline.svg)
+![Case 15. The highlights touch on the left. A 6 px gap separates them on the right without shrinking either button.](skills/rf-gpt-anti-ai/references/images/15.svg)
 
 > $rf-gpt-anti-ai The current and hovered sections blend together. Apply cases 13 and 15. Preserve the click targets and indentation.
 
@@ -24,7 +24,7 @@ Select the second row. Hover over its neighbors, then use Tab to focus them. Che
 
 ## Install in one project
 
-Download and extract the repository or use a local checkout. From the directory containing this README, choose one method. The skill consists of two Markdown files and has no runtime dependencies. Its instructions and case library are in Chinese. You can request findings in English.
+Download and extract the repository or use a local checkout. From the directory containing this README, choose one method. The package includes a Chinese skill entry point, an English and Chinese case library, and 15 shared SVG diagrams. No runtime dependencies are required. Ask for a review in English to use the English library.
 
 **macOS / Linux** — Replace the example path with the root of the project you want to review. The script copies local files only. It stops if the destination already exists or the skills directory is a symlink.
 
@@ -38,12 +38,14 @@ sh install.sh "/path/to/your-project"
 rf-gpt-anti-ai/
 ├── SKILL.md
 └── references/
-    └── cases.md
+    ├── cases.md
+    ├── cases.en.md
+    └── images/  (01.svg … 15.svg)
 ```
 
 Start a fresh session in the target project. In Codex, type `$rf-gpt-anti-ai` followed by your request. You can also ask your agent to read [SKILL.md](skills/rf-gpt-anti-ai/SKILL.md) and its case library directly. If you already have a global copy, use a test project and point the agent to the project-local files explicitly.
 
-To update, compare your local changes before manually replacing the two files. To uninstall, remove only the skill directory you copied.
+To update, compare your local changes before manually replacing the installed folder. To uninstall, remove only the skill directory you copied.
 
 ## Three prompts to try
 
@@ -71,7 +73,7 @@ Live checks require access to the page and browser tools. A screenshot alone can
 | 10–12 | Navigation across pages, theme consistency, adjacent options |
 | 13–15 | Highlight spacing, loading transitions, article outlines |
 
-To add a case, append the next number to the [case library](skills/rf-gpt-anti-ai/references/cases.md). Describe the context, observable problem, fix, and verification steps. Update the skill index and both READMEs. Use examples you have permission to share and remove private information.
+To add a case, append the next number to the [case library](skills/rf-gpt-anti-ai/references/cases.en.md). Describe the context, observable problem, fix, and verification steps. Update the skill index and both READMEs. Use examples you have permission to share and remove private information.
 
 ## License
 
