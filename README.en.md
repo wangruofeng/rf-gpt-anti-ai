@@ -26,13 +26,13 @@ Select the second row. Hover over its neighbors, then use Tab to focus them. Che
 
 ### 1. Ask your assistant (recommended)
 
-Open your project in Codex or Claude Code and send this prompt. The assistant needs read access to this private GitHub repository.
+Open your project in Codex or Claude Code and send this prompt.
 
 > Install `rf-gpt-anti-ai` from https://github.com/wangruofeng/rf-gpt-anti-ai in this project only. Keep any existing copy intact. Check that you can read `SKILL.md` and show me how to invoke the skill.
 
 ### 2. Use the skills CLI
 
-Run the [skills CLI](https://github.com/vercel-labs/skills) from your project root with Git, Node.js, npx and authorized Git credentials. List the skills, then choose one installation scope. Check for name conflicts before using `-y` to skip confirmation.
+Run the [skills CLI](https://github.com/vercel-labs/skills) from your project root with Git, Node.js and npx. List the skills, then choose one installation scope. Check for name conflicts before using `-y` to skip confirmation.
 
 ```sh
 # List available skills
