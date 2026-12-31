@@ -4,6 +4,8 @@ if [ "$#" -ne 1 ] || [ ! -d "$1" ]; then
   echo 'Usage: sh install.sh /path/to/existing-project' >&2
   exit 2
 fi
+license=$(CDPATH='' cd -P "$(dirname "$0")" && pwd)/LICENSE
+test -f "$license" && test -r "$license" || { echo 'Missing LICENSE' >&2; exit 1; }
 src=$(CDPATH='' cd -P "$(dirname "$0")" && pwd)/skills/rf-gpt-anti-ai
 project=$(CDPATH='' cd -P "$1" && pwd)
 dest="$project/.agents/skills/rf-gpt-anti-ai"
@@ -29,4 +31,5 @@ mkdir -p "$dest/references/images"
 for file do
   cp "$src/$file" "$dest/$file"
 done
+cp "$license" "$dest/LICENSE"
 printf 'Installed %s\n' "$dest"

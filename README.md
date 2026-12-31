@@ -1,6 +1,6 @@
 # rf-gpt-anti-ai
 
-**简体中文** · [English](README.en.md) · [15 个图解案例](skills/rf-gpt-anti-ai/references/cases.md) · [MIT](LICENSE)
+**简体中文** · [English](README.en.md) · [15 个图解案例](skills/rf-gpt-anti-ai/references/cases.md) · [MIT](LICENSE) · [v1.0.0](CHANGELOG.md) · [贡献指南](CONTRIBUTING.md)
 
 一个给 Codex 等编程助手用的界面审查 Skill。把截图、页面或组件交给它，让它指出具体哪里看着别扭、怎么改、改完怎样确认。名字里的「反 AI」指的是打磨生成界面里反复出现的设计问题。它不判断作品是否由 AI 生成。
 
@@ -76,5 +76,7 @@ rf-gpt-anti-ai/
 要追加案例，请在[案例库](skills/rf-gpt-anti-ai/references/cases.md)末尾接着编号，写清场景、可观察的问题、改法和验收步骤，并同步更新入口索引与两份 README。示例请使用自有或已获授权、已去除隐私信息的素材。
 
 ## 许可证
+
+安装脚本会为每个技能复制一份 MIT 许可证。手动安装或再次分发时，请将[许可证](LICENSE)一并放入各技能目录。
 
 [MIT License](LICENSE) · © 2026 wangruofeng

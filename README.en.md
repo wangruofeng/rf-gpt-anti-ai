@@ -1,6 +1,6 @@
 # rf-gpt-anti-ai
 
-[简体中文](README.md) · **English** · [15 illustrated cases](skills/rf-gpt-anti-ai/references/cases.en.md) · [MIT](LICENSE)
+[简体中文](README.md) · **English** · [15 illustrated cases](skills/rf-gpt-anti-ai/references/cases.en.md) · [MIT](LICENSE) · [v1.0.0](CHANGELOG.md) · [Contributing](CONTRIBUTING.md)
 
 A UI review skill for coding agents such as Codex. Give it a screenshot, a page, or a component to get a specific finding, a suggested fix, and a way to verify the result. The name refers to recurring design problems in generated interfaces. The skill does not detect AI authorship.
 
@@ -76,5 +76,7 @@ Live checks require access to the page and browser tools. A screenshot alone can
 To add a case, append the next number to the [case library](skills/rf-gpt-anti-ai/references/cases.en.md). Describe the context, observable problem, fix, and verification steps. Update the skill index and both READMEs. Use examples you have permission to share and remove private information.
 
 ## License
+
+The installer copies the MIT license into every installed skill. When copying manually, include the [license](LICENSE) with each folder.
 
 [MIT License](LICENSE) · © 2026 wangruofeng
