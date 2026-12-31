@@ -22,9 +22,41 @@
 
 选中第二项，用鼠标和 Tab 键分别移到相邻项。两块底色之间应始终看得见容器底色。再用窄屏和长标题复测，确认换行后缩进不变、焦点轮廓完整。6px 是这张示意图的取值，实际项目优先沿用自己的间距规范。
 
-## 安装到一个项目
+## 安装
 
-先下载并解压仓库，或使用已有的本地副本。进入含有本文件的仓库根目录，选择一种方式。安装包包含技能入口、中英文案例库和 15 张 SVG 对照图，无需运行时依赖。
+### 1. 自然语言安装（推荐）
+
+在目标项目里打开 Codex 或 Claude Code，直接发送下面这句话。仓库目前为私有，运行助手的环境需要有 GitHub 仓库读取权限。
+
+> 请从 https://github.com/wangruofeng/rf-gpt-anti-ai 安装 `rf-gpt-anti-ai` 到当前项目，保留已有的同名技能。安装后检查能否读取 `SKILL.md`，告诉我怎么调用。
+
+### 2. 使用 skills CLI
+
+在目标项目根目录运行 [skills CLI](https://github.com/vercel-labs/skills)。需要 Git、Node.js、npx 和已授权的 Git 凭据。先查看列表，再任选一种安装范围。确认没有同名冲突后再使用 `-y` 跳过确认。
+
+```sh
+# 查看可用技能
+npx skills add wangruofeng/rf-gpt-anti-ai --list
+
+# 当前项目，Codex
+npx skills add wangruofeng/rf-gpt-anti-ai -a codex -y
+
+# 全局，Claude Code
+npx skills add wangruofeng/rf-gpt-anti-ai -g -a claude-code -y
+```
+
+`-g` 表示所有项目可用。按需将 `-a` 后的值换成 `codex` 或 `claude-code`。重新打开会话，在 Codex 输入 `$rf-gpt-anti-ai`，或在 Claude Code 输入 `/rf-gpt-anti-ai`。
+
+### 3. 从本地源码安装
+
+已有仓库副本时，直接进入仓库根目录。
+
+```sh
+git clone https://github.com/wangruofeng/rf-gpt-anti-ai.git
+cd rf-gpt-anti-ai
+```
+
+安装包包含技能入口、中英文案例库和 15 张 SVG 对照图，无需运行时依赖。
 
 **macOS / Linux**　把示例路径换成要审查的项目根目录。脚本仅复制本地文件，遇到同名目录或软链接会停止。
 

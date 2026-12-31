@@ -22,9 +22,41 @@ Extra padding also extends the background. In case 15, adding space between adja
 
 Select the second row. Hover over its neighbors, then use Tab to focus them. Check that the container background stays visible between highlights. Repeat on a narrow screen with wrapping titles and verify indentation and focus rings. The 6 px gap fits this example. Use the spacing scale of your own design system.
 
-## Install in one project
+## Install
 
-Download and extract the repository or use a local checkout. From the directory containing this README, choose one method. The package includes a Chinese skill entry point, an English and Chinese case library, and 15 shared SVG diagrams. No runtime dependencies are required. Ask for a review in English to use the English library.
+### 1. Ask your assistant (recommended)
+
+Open your project in Codex or Claude Code and send this prompt. The assistant needs read access to this private GitHub repository.
+
+> Install `rf-gpt-anti-ai` from https://github.com/wangruofeng/rf-gpt-anti-ai in this project only. Keep any existing copy intact. Check that you can read `SKILL.md` and show me how to invoke the skill.
+
+### 2. Use the skills CLI
+
+Run the [skills CLI](https://github.com/vercel-labs/skills) from your project root with Git, Node.js, npx and authorized Git credentials. List the skills, then choose one installation scope. Check for name conflicts before using `-y` to skip confirmation.
+
+```sh
+# List available skills
+npx skills add wangruofeng/rf-gpt-anti-ai --list
+
+# Current project, Codex
+npx skills add wangruofeng/rf-gpt-anti-ai -a codex -y
+
+# Global, Claude Code
+npx skills add wangruofeng/rf-gpt-anti-ai -g -a claude-code -y
+```
+
+Use `-g` for all projects. Set `-a` to `codex` or `claude-code`. Start a new session and type `$rf-gpt-anti-ai` in Codex or `/rf-gpt-anti-ai` in Claude Code.
+
+### 3. Install from source
+
+If you already have a checkout, open its root directory.
+
+```sh
+git clone https://github.com/wangruofeng/rf-gpt-anti-ai.git
+cd rf-gpt-anti-ai
+```
+
+The package includes a Chinese skill entry point, an English and Chinese case library, and 15 shared SVG diagrams. No runtime dependencies are required. Ask for a review in English to use the English library.
 
 **macOS / Linux** — Replace the example path with the root of the project you want to review. The script copies local files only. It stops if the destination already exists or the skills directory is a symlink.
 
